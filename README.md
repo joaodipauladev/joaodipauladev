@@ -1,66 +1,53 @@
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,js,ts,react,nodejs,python,cs,dotnet,docker,azure,aws" />
+  <img src="https://skillicons.dev/icons?i=java,spring,python,js,ts,react,vue,nodejs,cs,dotnet,postgres,mysql,docker,azure,aws,linux" />
 </p>
 
 # 👋 Hey, I'm João Victor
 
-### Software Engineer | Cybersecurity | Secure Systems
+### Software Developer | Cybersecurity
 
-Software developer from Brazil 🇧🇷 passionate about engineering reliable, scalable and secure systems.
+Software developer from Brazil 🇧🇷 focused on building reliable and secure applications. I combine backend development, automation and security, with a QA background that makes testing part of how I build.
 
-I work across software development and cybersecurity, combining backend engineering, automation and secure architecture to build applications that are not only functional and scalable, but also resilient to threats.
+## 🔐 Security Experience
 
-My interests include **Software Engineering, Application Security, Security Automation, Cloud Security and Defensive Security**.
+- **University SOC (Estácio):** alert triage in a SIEM covering malware, ransomware, phishing, IAM and EDR.
+- **Application security:** code review, vulnerability fixes and access control on a paid traffic metrics application.
+- **Security testing:** port scanning with Nmap, SQL injection and XSS tests on software I worked on.
 
-## 🎯 Areas of Interest
+## 🚀 Projects
 
-- **Software Engineering:** system design, scalable architectures, APIs and maintainable code.
-- **Application Security (AppSec):** secure coding, API security, vulnerability assessment and security testing.
-- **Cybersecurity:** threat detection, security monitoring, incident investigation and defensive security.
-- **Cloud & Infrastructure Security:** AWS, Azure, Docker, identity management and secure configurations.
-- **Security Automation:** Python tooling, automated testing and security-focused workflows.
-- **DevSecOps:** integrating security into development pipelines and CI/CD processes.
-
-## 🚀 Current Projects
-
-- **IntraLink** — Corporate communication platform.
-- **CodeLingo** — Gamified programming learning platform.
+- **Web Vulnerability Scanner:** Python tool to find security issues in web pages.
+- **GuardAI:** AI agent for vulnerability analysis.
+- **IntraLink:** corporate communication platform built with TypeScript, Node.js and React.
+- **CodeLingo:** gamified programming learning platform.
+- **LGPD and Standards:** documentation on Brazil's data protection law and related standards.
 
 ## 🛠️ Tech Stack
 
-**Languages**
-- Java · Python · JavaScript · TypeScript · C#
+**Languages:** Java · Python · JavaScript · TypeScript · C#
 
-**Software Engineering**
-- React · Node.js · Express · .NET
-- REST APIs · PostgreSQL · Prisma
-- Software architecture · Automated testing
+**Development:** Spring Boot · Node.js · Express · React · Vue · .NET · REST APIs
 
-**Cloud & DevOps**
-- AWS · Azure DevOps · Docker · Git · GitHub
-- CI/CD · Infrastructure fundamentals
+**Data:** PostgreSQL · MySQL · Prisma
 
-**Security Focus**
-- OWASP Top 10 · Web & API Security
-- Secure Coding Practices
-- Linux & Networking Fundamentals
-- Security Monitoring & Log Analysis
-- Security Automation with Python
-- Cloud Security Fundamentals
+**Cloud & DevOps:** AWS · Azure DevOps · Docker · Git · GitHub · CI/CD
 
-## 📚 Engineering Principles
+**Testing:** Playwright · Automated testing
 
-- Security by design
-- Least privilege
-- Defense in depth
-- Clean, maintainable and testable code
-- Automation and continuous improvement
+**Security:** OWASP Top 10 · Web & API Security · Secure Coding · SIEM · Nmap · Linux & Networking Fundamentals
+
+## 🎓 Education and Courses
+
+- Technology degree in Systems Analysis and Development, Estácio de Sá (2026)
+- Network Defense, Cisco
+- Introduction to Cybersecurity, Cisco
+- Java + Spring Boot with AI Bootcamp, Itaú and DIO
+
+## 🎯 Interests
+
+Defensive Security · Application Security · Security Automation · Cloud Security · DevSecOps
 
 ## 📫 Contact
 
 - **LinkedIn:** [João Victor](https://www.linkedin.com/in/jo%C3%A3o-victor-d-1b5625132/)
 - **Email:** contato.joaovdipaula@gmail.com
-
----
-
-*Building secure software. Engineering resilient systems. Continuously learning.*
